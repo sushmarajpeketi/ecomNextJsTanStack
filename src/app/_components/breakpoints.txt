@@ -1,0 +1,6 @@
+Expression	Range
+----------------------
+up("sm")	≥ 600px
+down("md")	≤ 899px
+between("sm", "lg")	600 – 1199px
+only("md")	900 – 1199px

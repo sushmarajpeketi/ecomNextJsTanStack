@@ -1,0 +1,5 @@
+xs: 0       // mobiles
+sm: 600     // small tablets
+md: 900     // tablets / small laptops
+lg: 1200    // desktops
+xl: 1536    // big screens

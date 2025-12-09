@@ -1,0 +1,8 @@
+.success-toast {
+    background-color: rgba(86, 215, 86, 0.7);
+   
+}
+.error-toast {
+    background-color: rgba(237, 9, 9, 0.7);
+    
+}
